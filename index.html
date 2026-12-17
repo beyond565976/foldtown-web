@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 18l28 12v28L4 46z' fill='%23e2694f'/%3E%3Cpath d='M60 18L32 30v28l28-12z' fill='%232f7f86'/%3E%3C/svg%3E" />
+<title>折页小城 · Foldtown</title>
+<style>
+#splash { position:fixed; inset:0; z-index:9999; display:grid; place-content:center; gap:12px;
+  text-align:center; background:radial-gradient(circle at center,#ffb39625,transparent 65%),#282139;
+  color:#ffb396; font:15px system-ui,sans-serif; letter-spacing:.1em }
+#splash strong { font: bold 32px serif; letter-spacing:.18em }
+#splash::before { content:"⌂"; font-size:44px }
+</style>
+  <script type="module" crossorigin src="/foldtown-web/assets/index-CMnSii3y.js"></script>
+  <link rel="stylesheet" crossorigin href="/foldtown-web/assets/index-63_kePJL.css">
+</head>
+<body>
+<div id="splash" role="status"><strong>折页小城</strong><span>加载中 · 正在展开纸街…</span></div>
+<canvas id="c"></canvas>
+<header><h1>折页小城</h1><p id="tally"></p></header>
+<nav>
+  <button id="view">绕到背后</button>
+  <button id="sound" aria-label="声音开关">声音 开</button>
+  <button id="reset">重新翻开</button>
+</nav>
+<p id="hint" aria-live="polite"></p>
+</body>
+</html>
